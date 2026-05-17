@@ -1,0 +1,26 @@
+# Maven
+target/
+
+# Compiled files
+*.class
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated
+generated/
+generated-sources/
+generated-test-sources/
+
+# IDE (optional)
+.idea/
+*.iml
